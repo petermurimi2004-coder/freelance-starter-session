@@ -1,0 +1,6 @@
+{
+  "name": "Screenshot Magic",
+  "description": "App Store & Play Store screenshot mockup designer and generator with 3D device frames, gradient canvas, panoramic slides, and instant export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
